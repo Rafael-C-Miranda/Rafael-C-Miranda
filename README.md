@@ -21,6 +21,3 @@
 - Estruturas de Dados
 - Desenvolvimento Backend com Java
 
-## 📫 Contato
-
-- GitHub: https://github.com/SEU_USUARIO
